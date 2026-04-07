@@ -1,0 +1,67 @@
+@import 'tailwindcss';
+@config "../../../tailwind.config.js";
+
+/* Light mode (default) */
+:root {
+  --color-main-body: #ccc;
+  --color-main-text: #333;
+  --color-primary-back: #aaa;
+  --color-secondary-back: #bbb;
+  --color-generic-border: #aaa;
+  --color-dark-red: #922;
+  --color-dark-green: #292;
+  --color-generic-hover: #bbb;
+}
+
+/* Dark mode — applied via @nuxtjs/color-mode (.dark class on <html>) */
+.dark {
+  --color-main-body: #333;
+  --color-main-text: #ccc;
+  --color-primary-back: #555;
+  --color-secondary-back: #666;
+  --color-generic-border: #444;
+  --color-generic-hover: #555;
+}
+
+@layer utilities {
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    /* IE 10+ */
+    scrollbar-width: none;
+    /* Firefox */
+  }
+
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+    /* Chrome/Safari */
+  }
+
+  /* Firefox */
+  .scroll-thin {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(0, 0, 0, 0.1) transparent;
+  }
+
+  :is(.dark .scroll-thin) {
+    scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+  }
+
+  /* Chrome, Edge, Safari */
+  .scroll-thin::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  .scroll-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scroll-thin::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    border: 2px solid transparent;
+  }
+
+  :is(.dark .scroll-thin)::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+}

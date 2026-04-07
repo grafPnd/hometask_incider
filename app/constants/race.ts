@@ -1,0 +1,3 @@
+export const ROUND_LENGTHS = [1200, 1400, 1600, 1800, 2000, 2200] as const
+
+export const ROUNDS_COUNT = ROUND_LENGTHS.length

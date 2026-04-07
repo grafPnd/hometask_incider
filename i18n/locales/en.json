@@ -1,0 +1,31 @@
+{
+  "header": {
+    "title": "Horse Racing",
+    "controls": {
+      "generate": "Generate Program",
+      "start": "Start",
+      "pause": "Pause"
+    }
+  },
+  "horsesList": {
+    "title": "Horses List",
+    "name": "Name",
+    "condition": "Condition",
+    "color": "Color"
+  },
+  "programListing": {
+    "title": "Program",
+    "lap": "Lap {number}",
+    "position": "Pos",
+    "name": "Name"
+  },
+  "resultsListing": {
+    "title": "Results"
+  },
+  "stadium": {
+    "title": "Stadium",
+    "start": "Start",
+    "finish": "Finish",
+    "round": "Round:{number}"
+  }
+}
